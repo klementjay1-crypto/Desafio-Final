@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/style.css">
+    <title>Mingau página inicial</title>
+</head>
+<body>
+    <div id="Páginainicial">
+        <img id="logo" src="../ASENTS/LOGO.jpeg" alt="logotipo da marca">       
+        <div id="pesquisa">
+        <img src="../ASENTS/lupa.png" alt="lupa de pesquisa" width="100px" height="100px">
+        <input type="text" id="pesquisar" name="Buscar" placeholder="Precisando de algo hoje?">
+        <button onclick="pesquisar()"></button>
+        </div>
+        <div id="links">
+        <a id="Início" href ="../HTML/index.html">Início</a>
+        <a id="Cadastro" href="../HTML/index2.html">Cadastro</a>
+        <a id="Produtos" href="../HTML/index3.html">Produtos</a>
+        </div>
+    </div>
+    <div id="Pagina">
+        <h2> MINGAU <br> Amor e confiança em cada cuidado</h2>
+        <p>Cuidando com excelência do bem-estar e da saúde dos seus pets.</p>
+    </div>
+
+    <div class="formulario">
+        <div id="formulariotutor">
+        <h2>Cadastro</h2>
+        <form id= formulariocompleto action="#" method="#">
+            <p>Tutor(a):</p>
+            <div>
+            <label>Nome:</label>
+            <input type="text" id="nametutor" name="name" required>
+            </div>
+            <div>
+            <label>Telefone:</label>
+            <input type="number" id="number" name="Número de telefone" required maxlength="18" min="0">
+            </div>
+            <div>
+            <label>Gênero:</label>
+            <select id="genero" name="genero">
+                <option value="feminino">Feminino</option>
+                <option value="masculino">Masculino</option>
+                <option value="naoresponder">Não responder</option>
+            </select>
+            </div>
+            <div>
+            <label>Endereço:</label>
+            <input type="text" id="endereço" name="endereço" required>
+            </div>
+            <div>
+            <label>Data do atendimento:</label>
+            <input type="date" id="date" name="date" required>
+            </div>
+        </div>
+        <div id="formulariopet">
+            <p>Seu pet:</p>
+            <div>
+            <label>Nome:</label>
+            <input type="text" id="namepet" name="name" required>
+            </div>
+            <div>
+            <label>Idade:</label>
+            <input type="number" id="idade" name="idade" min="0">
+            </div>
+            <div>
+            <label>Porte:</label>
+            <select id="porte" name="porte">
+                <option value="mini">Mini: até \(5\) kg</option>
+                <option value="pequeno">Pequeno: de \(5\) kg a \(10\) kg, ou de \(25\) a \(40\) cm de altura. </option>
+                <option value="medio">Médio: de \(10\) kg a \(25\) kg, ou de \(40\) a \(60\) cm de altura. </option>
+                <option value="grande">Grande: de \(25\) kg a \(45\) kg, ou de \(60\) a \(70\) cm de altura. </option>
+                <option value="gigante">Gigante: acima de \(45\) kg, ou acima de \(70\) cm de altura. </option>
+            </select>
+            </div>
+            <div>
+            <input type="submit" id="submit" name="submit"/>
+            </div>
+        </form>
+        </div>
+    </div>
+    <script src="../JS/script.js"></script>
+</body>
+</html>
+

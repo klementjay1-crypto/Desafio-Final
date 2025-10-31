@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+*{
+    padding: 0px;
+    margin: 0px;
+    border: 0px;
+}
+
+
+body{
+    font-family: "Karla", sans-serif;
+    height: 100vh;
+    overflow-x: hidden;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 0.5fr 2.5fr; 
+    grid-template-areas: 
+    "Páginainicial Páginainicial"
+    "Pagina formulario";
+}
+
+/*-------------------------------------------------------*/
+
+#Páginainicial{
+    grid-area: Páginainicial;
+    background-color: #fef2e4;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    padding: 0%;
+    border-bottom: solid 1px #8CB0B0;
+}
+
+#logo{
+    height: 80px;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#pesquisa{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+#pesquisa>img{
+    width: 20px;
+    height: auto;
+    padding-right: 8px;
+}
+
+#pesquisa>input{
+    background-color: #fef2e4;
+    border: solid 0.2px black;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+#links {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-around;
+}
+
+#links> a{
+    margin-top: 15px;
+    text-decoration: none;
+    color:  #EED47F ;
+    font-size: 18px;
+    font-weight: bold;
+    transition: font-size 1s;
+}
+
+#links>a:hover{
+    font-size: 22px;
+}
+
+/*-------------------------------------------------------*/
+
+#Pagina{
+    grid-area: Pagina;
+    background-image: linear-gradient(to left, white, #8CB0B0);
+}
+
+#Pagina> h2{
+    font-size: 35px;
+    background-color: #8CB0B0;
+    margin-top: 100px;
+    border-bottom-right-radius: 20px;
+    border-top-right-radius: 20px;
+    color:  white;
+    padding-left: 10px;
+    padding-top: 5px;
+    padding-right: 50px;
+    display: inline-block;
+}
+
+#Pagina> p{
+    padding: 10px;
+    background-color: #432332;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+    font-size: 18px;
+    color:white;
+    display: inline-block;
+}
+
+/*-------------------------------------------------------*/
+
+.formulario{
+    grid-area: formulario;
+    display: flex;
+    flex-direction:column;
+}
+
+
+#formulariotutor> h2{
+    text-align: center;
+    border-radius: 10px;
+    background-color: #8CB0B0;
+    border: solid 1px #8CB0B0;
+    margin-top: 20px;
+    color: white;
+}
+
+#formulariotutor {
+    margin: 20px 5px 20px 5px;
+    background-color: transparent;
+    border-bottom: solid 0.5px #8CB0B0;
+    padding: 0px 0px 10px 0px;
+}
+
+p{
+    text-align: center;
+    color: #432332;
+    border-bottom: solid 0.5px #432332;
+    width: fit-content;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+label {
+    font-size: 18px;
+    color: #432332;
+    font-weight: 400;
+    margin: 5px 5px 20px 0px;
+    padding-bottom: 50px;
+}
+
+input{
+    border: solid 0.5px #8CB0B0;
+    border-radius: 7px;
+}
+
+select{
+    color: #432332;
+    border: solid 0.5px #8CB0B0;
+    border-radius: 7px;
+    width: 25%;
+}
+
+#submit{
+    text-align:start;
+    border-radius: 10px;
+    border: solid 0.5px #432332 ;
+    color:#432332;
+    background-color: transparent;
+    padding: 5px 20px 5px 20px;
+    font-weight:bold;
+    margin: 15px 0px 0px 0px;
+    transition: background-color 1s 1s; 
+}
+
+#submit:hover{
+    background-color: #EED47F;
+}
+
+
+/*-------------------------------------------------------*/
+
+
+@media (max-width: 768px) {
+    
+body{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.5fr 1fr 1.5fr; 
+    grid-template-areas: 
+    "Páginainicial"
+    "Pagina"
+    "formulario";
+}
+
+#links>a:hover{
+    font-size: 20px;
+}
+
+#Pagina{
+    background-image: linear-gradient(to top, white, #8CB0B0);
+}
+
+#Pagina> h2{
+    margin-top: 60px;
+}
+
+p{
+    margin: 10px 5px 20px 0px;
+}
+
+label {
+    margin: 20px 5px 20px 20px;
+    padding-bottom: 50px;
+}
+
+#formulariopet{
+    margin: 0px 5px 20px 20px;
+}
+
+#formulariotutor{
+    margin: 0px 5px 20px 20px;
+}
+
+#submit{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 90%;
+    text-align: center;
+    margin-left: 20px;
+}
+}
